@@ -1,10 +1,10 @@
-CREATE DATABASE db-usuarios;
+CREATE DATABASE db_usuarios;
 GO
 
-USE db-usuarios;
+USE db_usuarios;
 GO
 
-CREATE TABLE usuarios(
+CREATE TABLE usuarios (
     id INT IDENTITY(1,1) PRIMARY KEY,
     nome VARCHAR(150) NOT NULL,
     email VARCHAR(50) NOT NULL UNIQUE,
