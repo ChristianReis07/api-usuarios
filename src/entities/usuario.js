@@ -7,7 +7,7 @@ class Usuario {
         this.email = email; // Email do usuário (deve ser único)
         this.senha = senha; // Senha do usuário
         this.dataCriacao = dataCriacao; // Data de criação do usuário
-    }   
+    }
 }
 
 //Exporta a classe Usuario para ser utilizada em outros arquivos

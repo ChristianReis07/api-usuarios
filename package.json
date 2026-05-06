@@ -1,7 +1,7 @@
 {
   "name": "api-usuarios",
   "version": "1.0.0",
-  "description": "",
+  "description": "API NodeJS para cadastro e autenticação de usuários",
   "main": "index.js",
   "scripts": {
     "start": "node src/server.js",
@@ -10,16 +10,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ChristianReis07/api-usuarios.git"
+    "url": "git+https://github.com/Felliphe0498/api-usuarios.git"
   },
   "keywords": [],
-  "author": "Christian Reis",
+  "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/ChristianReis07/api-usuarios/issues"
+    "url": "https://github.com/Felliphe0498/api-usuarios/issues"
   },
-  "homepage": "https://github.com/ChristianReis07/api-usuarios#readme",
+  "homepage": "https://github.com/Felliphe0498/api-usuarios#readme",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
